@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\bin\Debug\net10.0\KafkaTest.Shared.exe
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\bin\Debug\net10.0\KafkaTest.Shared.deps.json
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\bin\Debug\net10.0\KafkaTest.Shared.runtimeconfig.json
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\bin\Debug\net10.0\KafkaTest.Shared.dll
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\bin\Debug\net10.0\KafkaTest.Shared.pdb
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.dll
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\refint\KafkaTest.Shared.dll
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.pdb
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\KafkaTest.Shared.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\KafkaTest\KafkaTest.Shared\obj\Debug\net10.0\ref\KafkaTest.Shared.dll

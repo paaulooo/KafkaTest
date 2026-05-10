@@ -1,0 +1,59 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  kafkatest.consumer:
+    build:
+      context: "C:\\Users\\Admin\\RiderProjects\\KafkaTest"
+      dockerfile: "KafkaTest.Consumer/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net10.0/KafkaTest.Consumer.dll"
+    environment:
+      DOTNET_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "kafkatest.consumer:dev"
+    ports: []
+    volumes:
+    - "C:\\Users\\Admin\\RiderProjects\\KafkaTest\\KafkaTest.Consumer:/app:rw"
+    - "C:\\Users\\Admin\\RiderProjects\\KafkaTest:/src:rw"
+    - "C:\\Users\\Admin\\.nuget\\packages:/home/app/.nuget/packages"
+    working_dir: "/app"
+  kafkatest.producer:
+    build:
+      context: "C:\\Users\\Admin\\RiderProjects\\KafkaTest"
+      dockerfile: "KafkaTest.Producer/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net10.0/KafkaTest.Producer.dll"
+    environment:
+      DOTNET_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "kafkatest.producer:dev"
+    ports: []
+    volumes:
+    - "C:\\Users\\Admin\\RiderProjects\\KafkaTest\\KafkaTest.Producer:/app:rw"
+    - "C:\\Users\\Admin\\RiderProjects\\KafkaTest:/src:rw"
+    - "C:\\Users\\Admin\\.nuget\\packages:/home/app/.nuget/packages"
+    working_dir: "/app"
+  kafkatest.shared:
+    build:
+      context: "C:\\Users\\Admin\\RiderProjects\\KafkaTest"
+      dockerfile: "KafkaTest.Shared/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net10.0/KafkaTest.Shared.dll"
+    environment:
+      DOTNET_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "kafkatest.shared:dev"
+    ports: []
+    volumes:
+    - "C:\\Users\\Admin\\RiderProjects\\KafkaTest\\KafkaTest.Shared:/app:rw"
+    - "C:\\Users\\Admin\\RiderProjects\\KafkaTest:/src:rw"
+    - "C:\\Users\\Admin\\.nuget\\packages:/home/app/.nuget/packages"
+    working_dir: "/app"

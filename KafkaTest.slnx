@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="KafkaTest.Consumer/KafkaTest.Consumer.csproj" />
+  <Project Path="KafkaTest.Producer/KafkaTest.Producer.csproj" />
+  <Project Path="KafkaTest.Shared/KafkaTest.Shared.csproj" />
+</Solution>
